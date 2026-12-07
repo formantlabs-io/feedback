@@ -1,6 +1,6 @@
 name: Samplist feedback
 description: Report a bug, suggest an improvement, or share feedback about Samplist.
-title: "[Samplist] "
+title: "[samplist] "
 labels: ["product:samplist"]
 body:
   - type: markdown

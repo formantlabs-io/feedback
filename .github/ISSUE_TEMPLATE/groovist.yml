@@ -1,6 +1,6 @@
 name: Groovist feedback
 description: Report a bug, suggest an improvement, or share feedback about Groovist.
-title: "[Groovist] "
+title: "[groovist] "
 labels: ["product:groovist"]
 body:
   - type: markdown
