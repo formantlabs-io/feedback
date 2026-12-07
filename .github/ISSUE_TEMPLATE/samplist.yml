@@ -1,0 +1,29 @@
+name: Samplist feedback
+description: Report a bug, suggest an improvement, or share feedback about Samplist.
+title: "[Samplist] "
+labels: ["product:samplist"]
+body:
+  - type: markdown
+    attributes:
+      value: "This issue will be public. Please leave out private information."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback category
+      options:
+        - Bug report
+        - Feature request
+        - General feedback
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like us to know?
+      description: For bugs, include steps to reproduce, what you expected, and what happened. For suggestions, describe what you want to accomplish.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system, and device (optional)
